@@ -1,0 +1,9 @@
+# Ignore large/generated data directories
+videos/
+landmarks/
+frames_native/
+
+# Ignore local Python virtual environments
+.venv/
+.venv_11/
+
